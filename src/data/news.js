@@ -4,6 +4,14 @@ import { diwaliForms, performersOpen, stallsOpen, volunteersOpen } from './diwal
 // Optional: image (+ imageAlt, imageTone 'plum' | 'marigold') and link { href, label }.
 export const news = [
   {
+    id: 'semester-recap-115-1',
+    title: '115-1 Semester Recap: A Semester of Belonging',
+    date: '2026-12-18',
+    category: 'Community',
+    excerpt: 'What a semester it has been. From welcoming new students at our Welcome Party, to making jalebi and finding a little taste of home, to celebrating Jashn-e-Diwali 2026 with more than 300 people, to cooking, laughing and making new friends at our Buddy Program Cook & Taste day with NTU ESA at Wanli Beach, every moment reminded us why this community is so special. Thank you to our performers, volunteers, partners and everyone who joined us, supported us and celebrated with us throughout the semester. Thank you for making NTU feel a little more like home. See you next semester.',
+    link: { href: 'https://www.instagram.com/ntu_india_association/', label: 'See the recap on Instagram' },
+  },
+  {
     id: 'call-for-stalls-2026',
     title: `Call for Stalls: Registration ${stallsOpen ? 'Open' : 'Closed'}`,
     date: '2026-10-27',

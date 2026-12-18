@@ -82,6 +82,28 @@ export default function Contact() {
           </form>
         </div>
       </section>
+
+      <section className="section section--alt">
+        <div className="container split">
+          <div className="split__aside">
+            <p className="eyebrow">India Taipei Association</p>
+            <h2>Contact ITA</h2>
+            <p>For passport, visa and consular services, please contact the India Taipei Association (ITA) directly. NTUIA is a student association and cannot process consular applications.</p>
+          </div>
+          <dl className="contact__list">
+            <dt>Address</dt>
+            <dd>Suite 1708, 17F, No. 333, Section 1, Keelung Road, Xinyi District, Taipei 110, Taiwan</dd>
+            <dt>General enquiries</dt>
+            <dd><a href="tel:+886227295154">+886-2-2729-5154</a> · <a href="mailto:inf.ita@mea.gov.in">inf.ita@mea.gov.in</a></dd>
+            <dt>Visa, passport and consular</dt>
+            <dd><a href="tel:+886227576112">+886-2-2757-6112</a> (telephone queries 3:30 pm to 5:00 pm) · <a href="mailto:secycons1.ita@mea.gov.in">secycons1.ita@mea.gov.in</a> · <a href="mailto:secycons2.ita@mea.gov.in">secycons2.ita@mea.gov.in</a></dd>
+            <dt>Consular timings</dt>
+            <dd>Monday to Friday, except ITA holidays. Submission of applications: 9:30 am to 12:00 noon. Collection of documents: 3:30 pm to 5:15 pm.</dd>
+            <dt>Website</dt>
+            <dd><a href="https://www.india.org.tw/page/contact/" target="_blank" rel="noreferrer">india.org.tw</a></dd>
+          </dl>
+        </div>
+      </section>
     </>
   )
 }
