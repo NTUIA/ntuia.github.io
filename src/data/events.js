@@ -9,26 +9,6 @@ import { showDiwali } from './site.js'
 // "Date to be announced" and stays in the upcoming list.
 export const events = [
   {
-    id: 'same-sound-different-family-2026',
-    title: 'Same sound. Different family.',
-    date: '2026-12-20',
-    time: '10:00 AM',
-    location: 'Online on Instagram and Threads',
-    description: 'A light-hearted look at words that sound alike across Mandarin and Indian languages, from Didi and Nana to Chechi and Jiejie. Follow along on our social channels.',
-    link: 'https://www.instagram.com/ntu_india_association/',
-    linkLabel: 'Follow on Instagram',
-  },
-  {
-    id: 'semester-recap-115-1',
-    title: '115-1 Semester Recap',
-    date: '2026-12-30',
-    time: '8:00 PM',
-    location: 'Online on Instagram and Threads',
-    description: 'A semester of belonging, in seven slides: the Welcome Party, a taste of home, Jashn-e-Diwali 2026 and new friends by the sea. Thank you for this semester.',
-    link: 'https://www.instagram.com/ntu_india_association/',
-    linkLabel: 'See it on Instagram',
-  },
-  {
     id: 'buddy-cook-taste-2026',
     title: 'Buddy Program × ESA Cook & Taste',
     date: null,
