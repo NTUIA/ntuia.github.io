@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import PageHeader from '../components/PageHeader.jsx'
 import { gallery } from '../data/gallery.js'
 import { site } from '../data/site.js'
+import { instagramPosts, instagramProfile } from '../data/instagram.js'
 
 export default function Gallery() {
   const [index, setIndex] = useState(null)
@@ -29,19 +30,33 @@ export default function Gallery() {
   return (
     <>
       <PageHeader eyebrow="Gallery" title="Moments from our events" subtitle="Photos from NTUIA gatherings and celebrations." />
-      {gallery.length === 0 && (
-        <section className="section">
-          <div className="container">
-            <div className="gallery-soon">
-              <h2>Photos coming soon</h2>
-              <p>We'll share photos from our events here soon. Until then, follow us on Instagram.</p>
-              <div className="gallery-soon__actions">
-                <a href={site.social.find((s) => s.label === 'Instagram').url} target="_blank" rel="noreferrer" className="btn btn--primary">Follow us on Instagram</a>
-              </div>
+      <section className="section">
+        <div className="container">
+          <div className="instagram-grid__head">
+            <div>
+              <p className="eyebrow">Instagram</p>
+              <h2>Latest from @ntu_india_association</h2>
+              <p>Photos and reels from our events, straight from Instagram. Tap any post to open it there.</p>
             </div>
+            <a href={instagramProfile} target="_blank" rel="noreferrer" className="btn btn--primary">Follow us on Instagram</a>
           </div>
-        </section>
-      )}
+          <div className="instagram-grid">
+            {instagramPosts.map((post) => (
+              <div key={post.url} className="instagram-grid__item">
+                <iframe
+                  src={`${post.url.replace(/\/$/, '')}/embed`}
+                  title={post.title}
+                  loading="lazy"
+                  allowTransparency="true"
+                  frameBorder="0"
+                  scrolling="no"
+                />
+                <a href={post.url} target="_blank" rel="noreferrer">{post.title} ↗</a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       {gallery.length > 0 && (
       <section className="section">
         <div className="container gallery">
