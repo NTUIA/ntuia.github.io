@@ -4,8 +4,8 @@ import { events } from '../data/events.js'
 import { byDate, isUpcoming } from '../utils.js'
 
 export default function Events() {
-  const upcoming = events.filter((e) => isUpcoming(e.date)).sort(byDate)
-  const past = events.filter((e) => !isUpcoming(e.date)).sort((a, b) => byDate(b, a))
+  const upcoming = events.filter((e) => !e.past && isUpcoming(e.date)).sort(byDate)
+  const past = events.filter((e) => e.past || !isUpcoming(e.date)).sort((a, b) => byDate(b, a))
 
   return (
     <>
@@ -16,7 +16,7 @@ export default function Events() {
           {upcoming.length ? (
             <div className="stack">{upcoming.map((e) => <EventCard key={e.id} event={e} />)}</div>
           ) : (
-            <p>No upcoming events right now.</p>
+            <p>No upcoming events right now. Follow us on Instagram for the next announcement.</p>
           )}
         </div>
       </section>

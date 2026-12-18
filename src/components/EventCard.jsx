@@ -14,7 +14,7 @@ export default function EventCard({ event, past = false }) {
           </>
         ) : (
           <>
-            <span className="day day--tba">TBA</span>
+            <span className="day day--tba">{event.past ? '115-1' : 'TBA'}</span>
             <span className="month">{event.title.match(/\d{4}/)?.[0] ?? 'Soon'}</span>
           </>
         )}
@@ -24,7 +24,7 @@ export default function EventCard({ event, past = false }) {
         <p className="meta event-card__when">
           {event.date
             ? <><time dateTime={event.date}>{formatDate(event.date, { weekday: 'long', day: 'numeric', month: 'long' })}</time>{event.time && `, ${event.time}`}</>
-            : 'Date and time to be announced'}
+            : event.past ? '115-1 semester' : 'Date and time to be announced'}
         </p>
         <p className="meta event-card__where">
           {event.mapUrl
@@ -32,6 +32,7 @@ export default function EventCard({ event, past = false }) {
             : event.location}
         </p>
         <p>{event.description}</p>
+        {event.link && <p><a className="link-arrow" href={event.link} target="_blank" rel="noreferrer">{event.linkLabel || 'Learn more'} ↗</a></p>}
       </div>
       {event.image && (
         <a className="event-card__poster" href={event.image} target="_blank" rel="noreferrer" aria-label={`Open the ${event.title} poster`}>
