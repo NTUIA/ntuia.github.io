@@ -80,7 +80,7 @@ export default function Home() {
       <section className="section section--alt home-welcome">
         <div className="container home-welcome__inner">
           <div>
-            <p className="eyebrow">🇮🇳 Welcome, 115-2 · 新生歡迎</p>
+            <p className="eyebrow">Welcome, 115-2 · 新生歡迎</p>
             <h2>Coming to NTU in 115-2? Start here.</h2>
             <p className="lead">
               New to Taiwan this semester? Our new-student guide walks you through documents,
@@ -88,18 +88,18 @@ export default function Home() {
               step by step, before you land and after you arrive.
             </p>
             <div className="home-hero__actions">
-              <Link reloadDocument to="/new-students" className="btn btn--primary">🎓 Open the new student guide</Link>
-              <Link reloadDocument to="/new-students#checklist" className="btn btn--outline">✅ Arrival checklist</Link>
+              <Link reloadDocument to="/new-students" className="btn btn--primary">Open the new student guide</Link>
+              <Link reloadDocument to="/new-students#checklist" className="btn btn--outline">Arrival checklist</Link>
             </div>
           </div>
           <ul className="home-welcome__chips" aria-label="What the guide covers">
-            <li>🧳 Documents checklist</li>
-            <li>💱 INR → USD → NT$</li>
-            <li>📱 SIM card</li>
-            <li>💳 EasyCard &amp; Student ID</li>
-            <li>🚲 YouBike first 30 free</li>
-            <li>🪪 ARC registration</li>
-            <li>❓ Basic FAQ</li>
+            <li>Documents checklist</li>
+            <li>INR → USD → NT$</li>
+            <li>SIM card</li>
+            <li>EasyCard &amp; Student ID</li>
+            <li>YouBike first 30 free</li>
+            <li>ARC registration</li>
+            <li>Basic FAQ</li>
           </ul>
         </div>
       </section>

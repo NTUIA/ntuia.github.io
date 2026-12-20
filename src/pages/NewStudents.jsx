@@ -18,7 +18,7 @@ export default function NewStudents() {
   return (
     <>
       <PageHeader
-        eyebrow="🇮🇳 Welcome, 115-2 · 歡迎來到臺大"
+        eyebrow="Welcome, 115-2 · 歡迎來到臺大"
         title="Welcome to NTU, 115-2."
         subtitle="Coming to National Taiwan University this semester? Start here — documents, money, SIM, EasyCard, YouBike, ARC and the small things that make week one easier."
       />
@@ -41,7 +41,7 @@ export default function NewStudents() {
         <div className="container">
           <div className="section__head">
             <div>
-              <p className="eyebrow">✅ Arrival checklist</p>
+              <p className="eyebrow">Arrival checklist</p>
               <h2>Your 115-2 checklist.</h2>
             </div>
             <p className="new-students__progress" aria-live="polite">
@@ -51,7 +51,7 @@ export default function NewStudents() {
 
           <div className="new-students__filters" role="group" aria-label="Filter checklist">
             <button type="button" className={filter === 'all' ? 'is-active' : ''} onClick={() => setFilter('all')}>
-              ✨ All
+              All
             </button>
             {checklistGroups.map((g) => (
               <button
@@ -60,7 +60,7 @@ export default function NewStudents() {
                 className={filter === g.id ? 'is-active' : ''}
                 onClick={() => setFilter(g.id)}
               >
-                {g.icon} {g.title}
+                <span className="new-students__badge" aria-hidden="true">{g.icon}</span> {g.title}
               </button>
             ))}
           </div>
@@ -73,7 +73,7 @@ export default function NewStudents() {
             .filter((g) => filter === 'all' || filter === g.id)
             .map((g) => (
               <div key={g.id} className="new-students__group">
-                <h3>{g.icon} {g.title}</h3>
+                <h3><span className="new-students__badge" aria-hidden="true">{g.icon}</span> {g.title}</h3>
                 <ul className="new-students__list">
                   {g.items.map((item) => {
                     const key = `${g.id}:${item.title}`
@@ -99,7 +99,7 @@ export default function NewStudents() {
       <section className="section">
         <div className="container">
           <div className="card new-students__arc">
-            <span className="new-students__icon" aria-hidden="true">🪪</span>
+            <span className="new-students__icon" aria-hidden="true">ARC</span>
             <div>
               <p className="eyebrow">ARC registration</p>
               <h2>Apply for your ARC online.</h2>
@@ -110,7 +110,7 @@ export default function NewStudents() {
                 Information → “Print Enrollment Proof”.
               </p>
               <a className="btn btn--primary" href={arcApplyUrl} target="_blank" rel="noreferrer">
-                🪪 Open ARC registration
+                Open ARC registration
               </a>
             </div>
           </div>
@@ -119,13 +119,13 @@ export default function NewStudents() {
 
       <section className="section section--alt" id="faq">
         <div className="container">
-          <p className="eyebrow">❓ Basic FAQ</p>
+          <p className="eyebrow">Basic FAQ</p>
           <h2>Questions every new student asks.</h2>
           <div className="new-students__faqs">
             {faqs.map((faq) => (
               <details key={faq.q} className="new-students__faq">
                 <summary>
-                  <span aria-hidden="true">{faq.icon}</span> {faq.q}
+                  <span className="new-students__badge" aria-hidden="true">{faq.icon}</span> {faq.q}
                 </summary>
                 <p>{faq.a}</p>
               </details>
@@ -141,7 +141,7 @@ export default function NewStudents() {
       <section className="cta">
         <div className="container cta__inner">
           <div>
-            <p className="eyebrow eyebrow--light">👋 We are glad you are here</p>
+            <p className="eyebrow eyebrow--light">We are glad you are here</p>
             <h2>See you on campus, 115-2.</h2>
             <p>
               Follow NTUIA for welcome announcements, and reach out if you are stuck on any step
@@ -155,10 +155,10 @@ export default function NewStudents() {
               target="_blank"
               rel="noreferrer"
             >
-              📸 Follow @ntu_india_association
+              Follow @ntu_india_association
             </a>
             <Link reloadDocument to="/contact" className="btn btn--outline">
-              ✉️ Contact NTUIA
+              Contact NTUIA
             </Link>
           </div>
         </div>

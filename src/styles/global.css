@@ -413,7 +413,11 @@ button.btn { font-family: inherit; }
 .home-welcome__chips li { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--saffron); border-radius: var(--radius); padding: 10px 14px; font-weight: 600; color: var(--navy-deep); }
 .new-students__card h2 { font-size: 1.35rem; margin: 10px 0 8px; }
 .new-students__card p { margin: 0; color: var(--slate); }
-.new-students__icon { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fdf0e2; font-size: 1.25rem; flex: none; }
+.new-students__icon { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #f3f5f8; border: 1px solid var(--saffron); color: var(--navy-deep); font: 700 0.72rem/1 var(--font-mono); letter-spacing: 0.04em; flex: none; }
+.new-students__badge { display: inline-grid; place-items: center; min-width: 30px; height: 22px; padding-inline: 6px; border: 1px solid var(--saffron); border-radius: 999px; background: #f3f5f8; color: var(--navy-deep); font: 700 0.7rem/1 var(--font-mono); letter-spacing: 0.04em; vertical-align: middle; margin-right: 6px; }
+.new-students__filters button.is-active .new-students__badge { background: transparent; color: #fff; }
+.home-welcome__chips li::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 9px; background: var(--saffron); transform: rotate(45deg); vertical-align: middle; }
+.footer__support strong::before { content: ''; display: inline-block; width: 18px; height: 3px; margin-right: 10px; background: var(--saffron); vertical-align: middle; }
 .new-students__progress { font-weight: 700; color: var(--navy-deep); margin: 0; }
 .new-students__filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
 .new-students__filters button { font: 600 0.95rem/1 var(--font-body); padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--navy); cursor: pointer; }

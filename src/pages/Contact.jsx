@@ -87,7 +87,7 @@ export default function Contact() {
       <section className="section">
         <div className="container">
           <div className="card support-ntuia">
-            <p className="eyebrow">🤝 Support NTUIA</p>
+            <p className="eyebrow">Support NTUIA</p>
             <h2>Help us support students at NTU.</h2>
             <p>
               NTUIA is a student-run club at National Taiwan University. Contributions and

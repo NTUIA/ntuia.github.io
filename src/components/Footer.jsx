@@ -45,7 +45,7 @@ export default function Footer() {
 
       <div className="container footer__support">
         <p>
-          <strong>🤝 Support NTUIA.</strong> Contributions and sponsorship help our student club
+          <strong>Support NTUIA.</strong> Contributions and sponsorship help our student club
           run events, cultural programmes and welcome support for new students at NTU.
         </p>
         <Link reloadDocument to="/contact">Contact us to contribute →</Link>
