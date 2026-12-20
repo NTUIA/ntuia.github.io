@@ -24,6 +24,7 @@ export const showDiwali = false
 
 export const navLinks = [
   { to: '/', label: 'Home' },
+  { to: '/new-students', label: 'New Students' },
   { to: '/about', label: 'About' },
   { to: '/events', label: 'Events' },
   { to: '/news', label: 'News' },
