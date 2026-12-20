@@ -2,7 +2,7 @@ import { useState } from 'react'
 import PageHeader from '../components/PageHeader.jsx'
 import { site } from '../data/site.js'
 
-const topics = ['Membership', 'Partnership or sponsorship', 'Question about an event', 'Something else']
+const topics = ['Membership', 'Support NTUIA / fundraising', 'Partnership or sponsorship', 'Question about an event', 'Something else']
 const empty = { name: '', email: '', topic: topics[0], message: '' }
 
 // Messages are sent through FormSubmit (https://formsubmit.co) to the inbox linked
@@ -80,6 +80,31 @@ export default function Contact() {
               {ready && status === 'error' && 'Your message could not be sent. Please check your connection and try again.'}
             </p>
           </form>
+        </div>
+      </section>
+
+
+      <section className="section">
+        <div className="container">
+          <div className="card support-ntuia">
+            <p className="eyebrow">Support NTUIA</p>
+            <h2>Help us support students at NTU.</h2>
+            <p>
+              NTUIA is a student-run club at National Taiwan University. Contributions and
+              sponsorship help us run cultural programmes and events, welcome and support new
+              students arriving in Taiwan, and keep our activities free or affordable for
+              everyone.
+            </p>
+            <p>
+              To contribute or sponsor an activity, contact us through the form above (choose
+              “Support NTUIA / fundraising”) or message us on Instagram at{' '}
+              <a href="https://www.instagram.com/ntu_india_association/" target="_blank" rel="noreferrer">
+                @ntu_india_association
+              </a>
+              . We will share the current contribution details and acknowledge supporters with
+              thanks.
+            </p>
+          </div>
         </div>
       </section>
 

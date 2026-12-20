@@ -9,6 +9,7 @@ import Events from './pages/Events.jsx'
 import News from './pages/News.jsx'
 import Gallery from './pages/Gallery.jsx'
 import Contact from './pages/Contact.jsx'
+import NewStudents from './pages/NewStudents.jsx'
 import NotFound from './pages/NotFound.jsx'
 import DiwaliEvent from './pages/DiwaliEvent.jsx'
 import Registration from './pages/Registration.jsx'
@@ -40,6 +41,7 @@ export default function App() {
           <Route path="/registration" element={showDiwali ? <Registration /> : <Navigate to="/" replace />} />
           <Route path="/news" element={<News />} />
           <Route path="/gallery" element={<Gallery />} />
+          <Route path="/new-students" element={<NewStudents />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
