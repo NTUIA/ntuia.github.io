@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { navLinks, site } from '../data/site.js'
+import ThemeIcon from './ThemeIcon.jsx'
 
 const year = new Date().getFullYear()
 
@@ -45,7 +46,7 @@ export default function Footer() {
 
       <div className="container footer__support">
         <p>
-          <strong>Support NTUIA.</strong> Contributions and sponsorship help our student club
+          <strong><span className="footer__support-icon"><ThemeIcon name="heart" label="Support NTUIA" /></span> Support NTUIA.</strong> Contributions and sponsorship help our student club
           run events, cultural programmes and welcome support for new students at NTU.
         </p>
         <Link reloadDocument to="/contact">Contact us to contribute →</Link>

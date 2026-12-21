@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
+import ThemeIcon from '../components/ThemeIcon.jsx'
 import { arcApplyUrl, checklistGroups, faqs, quickCards } from '../data/newStudents.js'
 
 export default function NewStudents() {
@@ -28,7 +29,7 @@ export default function NewStudents() {
           <div className="grid grid--2">
             {quickCards.map((card) => (
               <article key={card.title} className="card new-students__card">
-                <span className="new-students__icon" aria-hidden="true">{card.icon}</span>
+                <span className="new-students__icon"><ThemeIcon name={card.icon} label={card.title} /></span>
                 <h2>{card.title}</h2>
                 <p>{card.text}</p>
               </article>
@@ -51,7 +52,7 @@ export default function NewStudents() {
 
           <div className="new-students__filters" role="group" aria-label="Filter checklist">
             <button type="button" className={filter === 'all' ? 'is-active' : ''} onClick={() => setFilter('all')}>
-              All
+              <span className="new-students__badge"><ThemeIcon name="checklist" /></span> All
             </button>
             {checklistGroups.map((g) => (
               <button
@@ -60,7 +61,7 @@ export default function NewStudents() {
                 className={filter === g.id ? 'is-active' : ''}
                 onClick={() => setFilter(g.id)}
               >
-                <span className="new-students__badge" aria-hidden="true">{g.icon}</span> {g.title}
+                <span className="new-students__badge"><ThemeIcon name={g.icon} /></span> {g.title}
               </button>
             ))}
           </div>
@@ -73,7 +74,7 @@ export default function NewStudents() {
             .filter((g) => filter === 'all' || filter === g.id)
             .map((g) => (
               <div key={g.id} className="new-students__group">
-                <h3><span className="new-students__badge" aria-hidden="true">{g.icon}</span> {g.title}</h3>
+                <h3><span className="new-students__badge"><ThemeIcon name={g.icon} /></span> {g.title}</h3>
                 <ul className="new-students__list">
                   {g.items.map((item) => {
                     const key = `${g.id}:${item.title}`
@@ -81,7 +82,7 @@ export default function NewStudents() {
                       <li key={key} className={done[key] ? 'is-done' : ''}>
                         <label>
                           <input type="checkbox" checked={!!done[key]} onChange={() => toggle(key)} />
-                          <span className="new-students__icon" aria-hidden="true">{item.icon}</span>
+                          <span className="new-students__icon"><ThemeIcon name={item.icon} label={item.title} /></span>
                           <span>
                             <strong>{item.title}</strong>
                             <small>{item.detail}</small>
@@ -99,7 +100,7 @@ export default function NewStudents() {
       <section className="section">
         <div className="container">
           <div className="card new-students__arc">
-            <span className="new-students__icon" aria-hidden="true">ARC</span>
+            <span className="new-students__icon"><ThemeIcon name="idcard" label="ARC identity card" /></span>
             <div>
               <p className="eyebrow">ARC registration</p>
               <h2>Apply for your ARC online.</h2>
@@ -125,7 +126,7 @@ export default function NewStudents() {
             {faqs.map((faq) => (
               <details key={faq.q} className="new-students__faq">
                 <summary>
-                  <span className="new-students__badge" aria-hidden="true">{faq.icon}</span> {faq.q}
+                  <span className="new-students__badge"><ThemeIcon name={faq.icon} /></span> {faq.q}
                 </summary>
                 <p>{faq.a}</p>
               </details>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import ThemeIcon from '../components/ThemeIcon.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import { site } from '../data/site.js'
 
@@ -87,7 +88,7 @@ export default function Contact() {
       <section className="section">
         <div className="container">
           <div className="card support-ntuia">
-            <p className="eyebrow">Support NTUIA</p>
+            <p className="eyebrow support-ntuia__eyebrow"><span className="support-ntuia__icon"><ThemeIcon name="heart" label="Support NTUIA" /></span> Support NTUIA</p>
             <h2>Help us support students at NTU.</h2>
             <p>
               NTUIA is a student-run club at National Taiwan University. Contributions and
