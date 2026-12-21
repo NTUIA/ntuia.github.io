@@ -6,6 +6,7 @@ import { news } from '../data/news.js'
 import { committeeYear, team } from '../data/team.js'
 import { byDate, isUpcoming } from '../utils.js'
 import EventCard from '../components/EventCard.jsx'
+import ThemeIcon from '../components/ThemeIcon.jsx'
 import NewsCard from '../components/NewsCard.jsx'
 import TeamCard from '../components/TeamCard.jsx'
 import JourneyStory from '../components/journey/JourneyStory.jsx'
@@ -93,13 +94,13 @@ export default function Home() {
             </div>
           </div>
           <ul className="home-welcome__chips" aria-label="What the guide covers">
-            <li>Documents checklist</li>
-            <li>INR → USD → NT$</li>
-            <li>SIM card</li>
-            <li>EasyCard &amp; Student ID</li>
-            <li>YouBike first 30 free</li>
-            <li>ARC registration</li>
-            <li>Basic FAQ</li>
+            <li><ThemeIcon name="checklist" /> Documents checklist</li>
+            <li><ThemeIcon name="exchange" /> INR → USD → NT$</li>
+            <li><ThemeIcon name="sim" /> SIM card</li>
+            <li><ThemeIcon name="card" /> EasyCard &amp; Student ID</li>
+            <li><ThemeIcon name="bike" /> YouBike first 30 free</li>
+            <li><ThemeIcon name="idcard" /> ARC registration</li>
+            <li><ThemeIcon name="question" /> Basic FAQ</li>
           </ul>
         </div>
       </section>

@@ -451,3 +451,20 @@ button.btn { font-family: inherit; }
   .home-welcome__inner { grid-template-columns: 1fr; }
   .new-students__arc { flex-direction: column; }
 }
+
+/* Real theme line icons (replacing abbreviation badges) */
+.theme-icon { width: 22px; height: 22px; color: var(--navy-deep); flex: none; }
+.theme-icon__accent { stroke: var(--saffron); }
+.new-students__icon { font: inherit; letter-spacing: 0; }
+.new-students__icon .theme-icon { width: 24px; height: 24px; }
+.new-students__badge { min-width: 30px; width: 30px; height: 30px; padding-inline: 0; border-radius: 50%; }
+.new-students__badge .theme-icon { width: 18px; height: 18px; }
+.new-students__filters button.is-active .theme-icon { color: #fff; }
+.home-welcome__chips li { display: inline-flex; align-items: center; gap: 8px; }
+.home-welcome__chips li::before { content: none; }
+.home-welcome__chips .theme-icon { width: 19px; height: 19px; }
+.support-ntuia__eyebrow { display: flex; align-items: center; gap: 10px; }
+.support-ntuia__icon { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #f3f5f8; border: 1px solid var(--saffron); }
+.footer__support strong::before { content: none; }
+.footer__support-icon { display: inline-grid; place-items: center; width: 32px; height: 32px; margin-right: 8px; border-radius: 50%; border: 1px solid var(--saffron); vertical-align: middle; }
+.footer__support-icon .theme-icon { width: 18px; height: 18px; color: #fff; }
